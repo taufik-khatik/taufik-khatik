@@ -1,0 +1,43 @@
+name: Update Pinned Repositories
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # Sync every 12 hours
+  workflow_dispatch: # Allow manual run from GitHub Actions tab
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/pinned-repos.yml"
+      - ".github/scripts/update_pinned_repos.py"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-pinned:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync pinned repos into README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+          README_PATH: README.md
+        run: python3 .github/scripts/update_pinned_repos.py
+
+      - name: Commit and push if README.md changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "Pinned repos unchanged — nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: sync pinned repositories [skip ci]"
+          git push

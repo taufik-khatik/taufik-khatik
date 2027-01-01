@@ -1,284 +1,175 @@
+<!--
+  ========================================================================
+  COLLAPSIBLE SECTION GUIDE:
+  - Keep `open` on `<details open>`  -> Section is EXPANDED by default
+  - Remove `open` -> `<details>`      -> Section is COLLAPSED by default
+    (visitors click the section title to expand & read more)
+
+  PINNED REPOS:
+  - Automatically synced from GitHub pinned repositories every 12 hours
+    by `.github/workflows/pinned-repos.yml`.
+  - Do NOT remove the `PINNED_REPOS:START` / `PINNED_REPOS:END` markers.
+  ========================================================================
+-->
+
 <div align="center">
 
-# Hi, I'm Taufik Khatik 👋
+<img src="./assets/terminal-hero.svg" alt="taufik@simuphish Terminal" width="100%" />
 
-<br>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3500&pause=1000&color=blue&center=true&vCenter=true&width=700&lines=SENIOR+LARAVEL+%26+PHP+DEVELOPER;API+ARCHITECT+%26+BACKEND+DEVELOPER;FULL+STACK+DEVELOPER" alt="Typing SVG" />
-</p>
+<br/><br/>
 
-<p align="center">
-  <strong>Senior Backend Developer with 5+ years of experience specializing in scalable web applications, multi-database architecture, and secure API structures.</strong>
-</p>
-
-<p align="center">
-  <a href="https://taufikkhatik.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/taufik-khatik"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:taufikkhatik78692@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LIVE_NODE-10b981?style=for-the-badge&logo=gnubash&logoColor=040b08)](https://taufik-khatik.onrender.com/)
+[![Resume](https://img.shields.io/badge/RESUME-CLEARANCE_DOC-22d3ee?style=for-the-badge&logo=readthedocs&logoColor=040b08)](https://taufik-khatik.onrender.com/resume)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0f172a?style=for-the-badge&logo=linkedin&logoColor=10b981)](https://www.linkedin.com/in/taufik-khatik)
+[![Email](https://img.shields.io/badge/MAIL-ENCRYPTED_CHANNEL-064e3b?style=for-the-badge&logo=gmail&logoColor=6ee7b7)](mailto:taufikkhatik23@gmail.com)
+[![Views](https://komarev.com/ghpvc/?username=taufik-khatik&style=for-the-badge&color=14532d&label=VIEWS)](https://github.com/taufik-khatik)
 
 </div>
 
----
+<br/>
 
-## 🧑‍💻 About Me
+<img src="./assets/security-hud.svg" alt="Security Modules Strip" width="100%" />
 
-```php
-<?php
+<br/><br/>
 
-class TaufikKhatik extends SeniorDeveloper
-{
-    public string $location   = "Pune, Maharashtra, India 🇮🇳";
-    public string $role       = "Senior Laravel / PHP Backend Developer";
-    public int    $experience = 5; // years
+<details open>
+<summary><b><code>// MISSION_PROFILE — About Me</code></b></summary>
 
-    public array $currentWork = [
-        "Building backend systems at a cybersecurity company",
-        "Architecting production-grade REST APIs",
-        "Exploring Docker, CI/CD & system design patterns",
-    ];
+```bash
+$ cat /etc/taufik/mission.conf
+# Senior Laravel / PHP Developer · 5+ Years Experience · Pune, India
+# Specializing in multi-tenant SaaS, OWASP Top 10 hardening, high-throughput
+# queues, multi-DB architecture, and self-healing enterprise integrations.
 
-    public array $expertise = [
-        "REST API Architecture",
-        "AES-256 Encryption & JWT Multi-Guard Auth",
-        "Billing Engines & Wallet Systems",
-        "KYC Workflows & Payment Gateways",
-        "Multi-Database Architecture",
-        "WebSockets & Real-Time Systems",
-    ];
-
-    public array $openTo = [
-        "Senior Backend / Laravel Roles",
-        "FinTech · SaaS · CRM Platforms",
-        "Product-based Companies & Stable Startups",
-        "Remote & Hybrid Opportunities",
-    ];
-
-    public string $funFact = "I built 300+ production APIs solo — and they're all still running 🔥";
-}
+PRIMARY_DOMAIN="Cybersecurity · FinTech · Telecom · CRM"
+CORE_ENGINE="PHP 8.3 · Laravel 11 · MySQL 8 · PostgreSQL · Redis"
+AI_PIPELINES="Grok/xAI Training Generation · Conversational AI Personas"
+VERIFICATION="TDD · PHPUnit 11 (44+ suites / 1,000+ assertions)"
+OPEN_TO="Senior Backend / Laravel Roles · Product / FinTech / Remote & Hybrid"
 ```
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Backend & Frameworks**
-
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
-[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)](https://codeigniter.com)
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org)
-[![REST API](https://img.shields.io/badge/REST_API-FF5722?style=for-the-badge&logo=rest&logoColor=white)](#)
-
-**Databases**
-
-[![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
-[![Redis](https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
-
-**Auth & Security**
-
-[![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)](#)
-[![AES--256](https://img.shields.io/badge/AES--256_Encryption-4A4A4A?style=for-the-badge&logo=letsencrypt&logoColor=white)](#)
-[![OAuth](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)](#)
-
-**Testing**
-
-[![PHPUnit](https://img.shields.io/badge/PHPUnit-FF5722?style=for-the-badge&logo=phpunit&logoColor=white)](https://phpunit.de)
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://postman.com)
-[![Hoppscotch](https://img.shields.io/badge/Hoppscotch-FF5722?style=for-the-badge&logo=hoppscotch&logoColor=white)](https://hoppscotch.io)
-[![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white)](https://swagger.io)
-
-**Version Control**
-
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
-[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com)
-[![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)](https://bitbucket.org)
-
-**Cloud, DevOps & Tools**
-
-[![AWS S3](https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)](https://aws.amazon.com/s3)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://ubuntu.com)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://linux.com)
-[![Linear](https://img.shields.io/badge/Linear-CD9B1D?style=for-the-badge&logo=linear&logoColor=white)](https://linear.app)
-[![Hubspot](https://img.shields.io/badge/Hubspot-FF6F00?style=for-the-badge&logo=hubspot&logoColor=white)](https://hubspot.com)
-[![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)](https://jira.com)
-
-**Frontend (Basic)**
-
-[![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://html.com)
-[![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://css.com)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://javascript.com)
-[![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)](https://jquery.com)
-[![Ajax](https://img.shields.io/badge/Ajax-FFD700?style=for-the-badge&logo=ajax&logoColor=white)](https://ajax.com)
-[![Axios](https://img.shields.io/badge/Axios-5A27A0?style=for-the-badge&logo=axios&logoColor=white)](https://axios-http.com)
-[![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://vuejs.org)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com)
-
-</div>
+</details>
 
 ---
 
-## 🚀 Flagship Projects
+<details open>
+<summary><b><code>// MISSION_LOGS — Production Deployments (Flagship Projects)</code></b></summary>
 
-### 🔗 [Subhx Connect](https://subhxconnect.com) — Large-Scale Broadband CRM Platform
+| ID | System | Status | Operational Impact |
+|---|---|---|---|
+| `01` | **[SimuPhish](https://simuphish.com)** | `LIVE` | Cybersecurity & HRM SaaS for **60,000+ enterprise users** across **12 attack simulation channels**; **12x faster analytics** (`5.5m → 58s`, `-82.7%`); **100+ VAPT fixes**; **17+ self-healing connectors**; ClamAV + SSE |
+| `02` | **[Subhx Connect](https://subhxconnect.com)** | `LIVE` | Broadband CRM powering Admin, Operator, Engineer Portal & 2 Play Store apps; **150+ REST APIs**; 4 JWT guards; AES-256; billing, commission & KYC/e-Sign engines · [Customer App](https://play.google.com/store/apps/details?id=com.connect.subhx_connect) / [Engineer App](https://play.google.com/store/apps/details?id=com.subhx.connect_inhouse) |
+| `03` | **[CoinsPe](https://coinspe.com)** | `LIVE` | FIU-Registered, ISO/IEC Certified Crypto Exchange; multi-wallet AES-256-CBC; MySQL + PostgreSQL sync; 3-level KYC (Decentro/Signzy); P2P engine; 2FA · [Play Store](https://play.google.com/store/apps/details?id=com.coinspe.coinspe) |
+| `04` | **[Clicks 2 Compare](https://click2compare.in/)** | `LIVE` | Dubai-based Financial CRM with mortgage proposal engine & EMI calculation logic |
+| `05` | **[Easy Invoice Generator](https://exrtechsolutions.com/our-product/#form)** | `LIVE` | Multi-currency invoicing, automated tax computation, DomPDF export & email dispatch |
 
-> Comprehensive broadband CRM & service operations management platform designed for internet service providers (ISPs), enabling complete automation of customer onboarding, KYC, plan management, field operations, billing, and service request handling.
-
-| What I built | Details |
-|---|---|
-| 🏗️ Full backend ecosystem | Powers Admin Panel · Operator Panel · Engineer Portal · Web Portal · 2 Mobile Apps |
-| 📡 150+ Production APIs | Onboarding, KYC, Billing, Ticketing, Inventory, Field Operations |
-| 🔐 4 JWT Auth Systems | Admin / Operator / Engineer / Customer — AES-256 encrypted |
-| 💳 Billing Engine | Auto-bills, renewals, payment logs, subscription plans |
-| 🎯 Commission Engine | Monthly targets, role-based rules, penalties, automated payouts |
-| 🎁 Referral System | Referral codes, reward tracking, automated credit logic |
-| 📄 e-Sign + PDF flow | AWS S3 storage, dynamic PDF generation |
-| ⚡ Real-time | WebSockets + Redis queues + cron job automation |
-
-**Stack:** `Laravel` `PostgreSQL` `JWT` `AES-256` `Redis Queue` `WebSockets` `AWS S3`
-
-📱 **Live Apps:** [Customer App](https://play.google.com/store/apps/details?id=com.connect.subhx_connect) · [Engineer App](https://play.google.com/store/apps/details?id=com.subhx.connect_inhouse)
+</details>
 
 ---
 
-### 💰 [CoinsPe](https://coinspe.com) — FIU-Registered Crypto Exchange (ISO/IEC Certified)
+<details open>
+<summary><b><code>// PINNED_REPOS — Live Synced from GitHub Pins</code></b></summary>
 
-> Secure digital asset platform with wallets, P2P trading, KYC & real-time modules
+<!-- PINNED_REPOS:START -->
+| Repository | Description | Language | Stats |
+|---|---|---|---|
+| [**secure-vault-web**](https://github.com/taufik-khatik/secure-vault-web) | A fully serverless, end-to-end encrypted password manager built on Google Workspace. | `—` | ⭐ 0 · 🍴 0 |
+| [**cloudinary-integration-docs**](https://github.com/taufik-khatik/cloudinary-integration-docs) | Cloudinary integration setup for Laravel & plain PHP — with step-by-step docs, working code examples, and troubleshooti… | `PHP` | ⭐ 1 · 🍴 0 |
+| [**laravel-chunked-uploader**](https://github.com/taufik-khatik/laravel-chunked-uploader) | This project supports large video uploads using a chunk-based uploader, merging chunks on the server, uploading the fin… | `Blade` | ⭐ 1 · 🍴 0 |
+| [**employee-management-system**](https://github.com/taufik-khatik/employee-management-system) | The project likely includes features to manage employee data such as creating, editing, and deleting employee records.… | `PHP` | ⭐ 1 · 🍴 0 |
+| [**user-role-authorization**](https://github.com/taufik-khatik/user-role-authorization) | This Laravel project focuses on user role authorization using role-based access control (RBAC) with MySQL. It includes… | `PHP` | ⭐ 1 · 🍴 0 |
+| [**hierarchical_member_management**](https://github.com/taufik-khatik/hierarchical_member_management) | The project allows users to create and manage a hierarchy of members with parent-child relationships | `HTML` | ⭐ 1 · 🍴 0 |
 
-| What I built | Details |
-|---|---|
-| 👛 Multi-wallet System | AES-256-CBC encryption, multi-crypto/fiat, frozen-balance logic |
-| 🗄️ Multi-DB Architecture | MySQL + PostgreSQL with smooth cross-DB data sync |
-| 🪪 3-Level KYC | Basic / Advanced / Corporate via Decentro & Signzy APIs |
-| 🤖 P2P Automation | Binance rate integration & algorithmic trade tracking |
-| 🔒 Auth & Security | 2FA, social login (Google/Facebook), granular permissions |
-| 💬 Real-time Chat | WebSocket-powered chat system |
-| 📊 Admin Dashboards | Full modules — users, wallets, deposits, withdrawals, P2P |
+_Auto-synced from GitHub pinned repositories._
+<!-- PINNED_REPOS:END -->
 
-**Stack:** `Laravel` `MySQL` `PostgreSQL` `JWT` `AES-256` `WebSockets` `KYC APIs` `P2P Engine`
-
-📱 **Live App:** [CoinsPe on Play Store](https://play.google.com/store/apps/details?id=com.coinspe.coinspe)
-
----
-
-<div align="center" style="margin: 30px 0;border: 1px solid #15a5df;border-radius: 5px;padding: 20px">
-    <p><strong>🚀 Explore More Projects</strong></p>
-    <p>Click the badge to explore more interesting engineering projects on my live portfolio:</p>
-    <a href="https://taufik-khatik.onrender.com/projects" target="_blank">
-        <img src="https://img.shields.io/badge/Explore_More_Projects-15a5df?style=for-the-badge&logo=githubpages&logoColor=black" alt="Explore Projects" />
-    </a>
-</div>
+</details>
 
 ---
 
-## 📌 Open Source & Notable Repos
+<details>
+<summary><b><code>// ARSENAL — Full Technical Stack (Click to expand)</code></b></summary>
 
-| Repository | What It Is | Stack |
+```yaml
+languages:    [PHP 8.3, SQL, JavaScript, HTML5/CSS3]
+frameworks:   [Laravel 11, Laravel Queues, Sanctum, CodeIgniter]
+architecture: [DDD, Service Layer, Multi-Tenancy, Event-Driven, REST APIs]
+databases:    [MySQL 8 (InnoDB), PostgreSQL, SQLite, Redis]
+security:     [OWASP Top 10, VAPT, JWT, OAuth 2.0, SSO, SCIM 2.0, LDAP/AD, AES-256, HMAC, ClamAV]
+integrations: [Microsoft Graph, Entra ID, Teams, WhatsApp Cloud, Twilio, Okta, JumpCloud, BambooHR, Zoho, Razorpay]
+cloud_devops: [AWS S3, Docker, Linux/Ubuntu, Git, Cron, pm2, SSE, WebSockets]
+testing:      [PHPUnit 11, TDD, Feature Tests, SQLite In-Memory, Laravel Pint]
+ai_llm:       [Grok/xAI API, AI Training Generation, Conversational AI Personas, LLM Data Privacy]
+```
+
+</details>
+
+---
+
+<details>
+<summary><b><code>// FIELD_REPORTS — Engineering Articles & Blogs (Click to expand)</code></b></summary>
+
+- **Latest (Dec 2026):** [Why I Built a Zero-Knowledge Password Manager on Google Sheets (₹100)](https://taufik-khatik.onrender.com/blog/why-i-built-a-zero-knowledge-password-manager-on-google-sheets-and-why-it-costs-only-rs100)
+- [Building Scalable & Secure Laravel APIs – Best Practices from Real Projects](https://taufik-khatik.onrender.com/blog/building-scalable-secure-laravel-apis-best-practices-from-real-projects)
+- [Laravel Performance Optimization – Techniques I Use in Production](https://taufik-khatik.onrender.com/blog/laravel-performance-optimization-techniques-i-use-in-production)
+- [How JWT Authentication Works in Laravel – Complete Guide with Refresh Tokens](https://taufik-khatik.onrender.com/blog/how-jwt-authentication-works-in-laravel-complete-guide-with-refresh-tokens)
+- [How I Designed a Multi-Database Laravel System (MySQL + PostgreSQL)](https://taufik-khatik.onrender.com/blog/how-i-designed-a-multi-database-laravel-system-mysql-postgresql)
+- [View All Articles →](https://taufik-khatik.onrender.com/blogs)
+
+</details>
+
+---
+
+<details>
+<summary><b><code>// SERVICE_RECORD — Work Experience 2021 → Present (Click to expand)</code></b></summary>
+
+| Period | Organization | Designation |
 |---|---|---|
-| [laravel-multi-tenant](https://github.com/taufik-khatik/laravel-multi-tenant) | Production-ready Single-DB Multi-Tenancy boilerplate — Global Scopes, custom Middleware, subdomain-based tenant resolution, BelongsToTenant trait | `Laravel 11` `PHP` `MySQL` |
-| [cloudinary-integration-docs](https://github.com/taufik-khatik/cloudinary-integration-docs) | Step-by-step Cloudinary integration guide for Laravel & plain PHP — with working code examples & troubleshooting | `Laravel` `PHP` |
-| [simuphish-chunked-uploader](https://github.com/taufik-khatik/simuphish-chunked-uploader) | Large video uploader using chunk-based approach — merges chunks server-side, uploads to Cloudinary, notifies admin via Laravel Mail | `Laravel` `Blade` |
-| [docker-ubuntu-wsl2-setup](https://github.com/taufik-khatik/docker-ubuntu-wsl2-setup) | Complete setup guide for Ubuntu WSL2 + Docker Desktop on Windows — tested & verified step-by-step | `Docker` `Ubuntu` `WSL2` |
-| [user-role-authorization](https://github.com/taufik-khatik/user-role-authorization) | RBAC system with role-based access control, user auth, registration & management | `Laravel` `MySQL` |
-| [hierarchical-member-management](https://github.com/taufik-khatik/hierarchical_member_management) | Parent-child hierarchical member management system | `PHP` `HTML` |
+| `May 2026 – Present` | **SimuPhish Cyber Security FZC LLC** | Senior Laravel Developer |
+| `May 2024 – Feb 2026` | **Subhx Infotech (OPC) Pvt Ltd** | Senior Laravel Developer |
+| `Jul 2023 – Feb 2024` | **Amura Marketing Technologies** | Backend Web Developer |
+| `Nov 2022 – Jul 2023` | **Exr Tech Solutions** | Software Developer |
+| `Mar 2022 – Nov 2022` | **Syntiaro Solution** | Software Developer |
+| `Feb 2021 – Feb 2022` | **XtrazCon Solution** | Software Developer |
+
+</details>
 
 ---
 
-## 📊 GitHub Analytics
+<details>
+<summary><b><code>// EDUCATION_AND_LANGUAGES — Background (Click to expand)</code></b></summary>
 
-<div align="center">
+- **Degree:** Bachelor of Engineering (B.E.) — Mechanical Engineering (2020)
+- **Institute:** R. C. Patel Institute of Technology, Shirpur, Maharashtra, India (`7.11 CGPA`)
+- **Languages:** English · Hindi · Marathi
 
-<img src="https://github-readme-stats.vercel.app/api?username=taufik-khatik&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=taufik-khatik&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="170"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=taufik-khatik&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
-
-</div>
+</details>
 
 ---
 
-<!-- ### ⏳ Live Weekly Coding Analytics (WakaTime)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=taufik-khatik&theme=react&hide_border=true" alt="WakaTime Activity Tracker" />
-</p>
-
---- -->
-
-<!-- ## 🏆 GitHub Trophies
+<details open>
+<summary><b><code>// TELEMETRY — GitHub Analytics & Streak</code></b></summary>
 
 <div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=taufik-khatik&theme=tokyonight&no-frame=true&no-bg=false&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=taufik-khatik&show_icons=true&bg_color=040b08&title_color=10b981&icon_color=22d3ee&text_color=a7f3d0&border_color=14532d&count_private=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=taufik-khatik&background=040b08&border=14532d&stroke=14532d&ring=10b981&fire=22d3ee&currStreakLabel=6ee7b7&sideLabels=6ee7b7&dates=4ade80&currStreakNum=ecfdf5&sideNums=ecfdf5" height="165" />
 </div>
 
---- -->
-
-<!-- ## 🌊 Contribution Wave
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=taufik-khatik&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
---- -->
-
-## 🐍 Code Contribution Snake Game Graph
-*This auto-generated snake updates daily by tracing commit history logs across my development workflows:*
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/taufik-khatik/taufik-khatik/output/github-contribution-grid-snake.svg" alt="Snake Activity Contribution" width="100%"/>
-</p>
+</details>
 
 ---
 
-## 💼 Work Experience
-
-| Company | Role | Duration |
-|---|---|---|
-| 🔒 SimuPhish Cyber Security FZC LLC | Laravel Developer | May 2026 – Present |
-| 🏢 Subhx Infotech (OPC) Pvt Ltd | Laravel Developer | May 2024 – Feb 2026 |
-| 📣 Amura Marketing Technologies | Backend Web Developer | Jul 2023 – Feb 2024 |
-| 💻 Exr Tech Solutions | Software Developer | Nov 2022 – Jul 2023 |
-| 🖥️ Syntiaro Solution | Software Developer | Mar 2022 – Nov 2022 |
-| 🌐 XtrazCon | Software Developer | Feb 2021 – Feb 2022 |
-
----
-
-<!-- ## 🎮 Play Space Shooter Game
-
-<p align="center">
-  <a href="https://github.com/czl9707/gh-space-shooter" target="_blank">
-    <img src="https://github.com/czl9707/gh-space-shooter/raw/main/example.gif" alt="Play Space Shooter Game" width="70%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.4);" />
-  </a>
-</p>
-
---- -->
-
-## 🤝 Let's Build Something Together
-
-I'm open to **senior backend / Laravel developer roles** — product-based companies, FinTech platforms, and stable startups preferred. Remote and hybrid welcome.
+<details open>
+<summary><b><code>// CONTRIBUTION_SNAKE — Live Commit Trace</code></b></summary>
 
 <div align="center">
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-taufikkhatik.netlify.app-FF2D20?style=for-the-badge)](https://taufikkhatik.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/taufik-khatik)
-[![Email](https://img.shields.io/badge/Gmail-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taufikkhatik78692@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=taufik-khatik&style=for-the-badge&color=185FA5&label=Profile+Views)](https://github.com/taufik-khatik)
-
+  <img src="https://raw.githubusercontent.com/taufik-khatik/taufik-khatik/output/github-contribution-grid-snake.svg" alt="Snake Contribution Graph" width="100%" />
 </div>
 
----
+</details>
+
+<br/>
 
 <div align="center">
-<sub>Built with ❤️ in Pune, India · Open to remote & hybrid · © Taufik Khatik</sub>
+  <code>$ exit 0  # Built in Pune, India · Taufik Mukhtar Khatik · v1.0.0</code>
 </div>

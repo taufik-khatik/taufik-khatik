@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 66" width="960" height="66" role="img" aria-label="Security Modules Strip">
+  <title>Security &amp; Architecture Modules</title>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="6" width="960" height="54" rx="10" fill="#040b08" stroke="#14532d" stroke-width="1.2"/>
+  <text x="20" y="28" class="mono" font-size="11.5" fill="#22d3ee">[SEC_CLEARANCE]</text>
+  <text x="148" y="28" class="mono" font-size="11.5" fill="#86efac">VAPT_FIXED: 100+ (SSRF · IDOR · Access Control · PII-Safe Logging)</text>
+  <text x="20" y="48" class="mono" font-size="11.5" fill="#22d3ee">[AUTH_GUARD]   </text>
+  <text x="148" y="48" class="mono" font-size="11.5" fill="#86efac">httpOnly JWT · CSPRNG OTP · Magic Links · OAuth 2.0 · SCIM 2.0 · LDAP/AD · 2FA</text>
+</svg>
