@@ -73,11 +73,11 @@ OPEN_TO="Senior Backend / Laravel Roles · Product / FinTech / Remote & Hybrid"
 <!-- PINNED_REPOS:START -->
 | Repository | Description | Language | Stats |
 |---|---|---|---|
+| [**community-games**](https://github.com/taufik-khatik/community-games) | Play Chess & Tic-Tac-Toe right inside GitHub READMEs using Issues & Actions — zero setup, open to everyone! Multiplayer… | `Python` | ⭐ 0 · 🍴 0 |
+| [**claude-job-skill**](https://github.com/taufik-khatik/claude-job-skill) | AI job search assistant skill for Indian professionals, for Claude and Google Antigravity: job search, tailored ATS res… | `—` | ⭐ 0 · 🍴 0 |
 | [**secure-vault-web**](https://github.com/taufik-khatik/secure-vault-web) | A fully serverless, end-to-end encrypted password manager built on Google Workspace. | `—` | ⭐ 0 · 🍴 0 |
 | [**cloudinary-integration-docs**](https://github.com/taufik-khatik/cloudinary-integration-docs) | Cloudinary integration setup for Laravel & plain PHP — with step-by-step docs, working code examples, and troubleshooti… | `PHP` | ⭐ 1 · 🍴 0 |
-| [**laravel-chunked-uploader**](https://github.com/taufik-khatik/laravel-chunked-uploader) | This project supports large video uploads using a chunk-based uploader, merging chunks on the server, uploading the fin… | `Blade` | ⭐ 1 · 🍴 0 |
-| [**employee-management-system**](https://github.com/taufik-khatik/employee-management-system) | The project likely includes features to manage employee data such as creating, editing, and deleting employee records.… | `PHP` | ⭐ 1 · 🍴 0 |
-| [**user-role-authorization**](https://github.com/taufik-khatik/user-role-authorization) | This Laravel project focuses on user role authorization using role-based access control (RBAC) with MySQL. It includes… | `PHP` | ⭐ 1 · 🍴 0 |
+| [**laravel-multi-tenant**](https://github.com/taufik-khatik/laravel-multi-tenant) | Laravel Single DB Multi-Tenancy — A production-ready Laravel 11 boilerplate implementing single-database multi-tenancy… | `Blade` | ⭐ 1 · 🍴 0 |
 | [**hierarchical_member_management**](https://github.com/taufik-khatik/hierarchical_member_management) | The project allows users to create and manage a hierarchy of members with parent-child relationships | `HTML` | ⭐ 1 · 🍴 0 |
 
 _Auto-synced from GitHub pinned repositories._
