@@ -87,6 +87,29 @@ _Auto-synced from GitHub pinned repositories._
 
 ---
 
+<details open>
+<summary><b><code>// COMMUNITY_GAMES — Play Live on My GitHub!</code></b></summary>
+
+<div align="center">
+  <a href="https://github.com/taufik-khatik/community-games">
+    <img src="https://raw.githubusercontent.com/taufik-khatik/community-games/main/assets/banner.svg" alt="Community Games — Play Chess & Tic-Tac-Toe on GitHub" width="100%" />
+  </a>
+
+  <br/><br/>
+
+  [![Play Chess](https://img.shields.io/badge/PLAY-CHESS-10b981?style=for-the-badge&logo=lichess&logoColor=040b08)](https://github.com/taufik-khatik/community-games/tree/main/games/chess)
+  [![Play Tic-Tac-Toe](https://img.shields.io/badge/PLAY-TIC--TAC--TOE-22d3ee?style=for-the-badge&logo=gamejolt&logoColor=040b08)](https://github.com/taufik-khatik/community-games/tree/main/games/tic-tac-toe)
+  [![Star Repo](https://img.shields.io/github/stars/taufik-khatik/community-games?style=for-the-badge&color=fbbf24&label=STAR_REPO)](https://github.com/taufik-khatik/community-games/stargazers)
+</div>
+
+<br/>
+
+Play **Chess** and **Tic-Tac-Toe** directly via GitHub Issues & Actions — zero setup, open to everyone! Click any move link, submit the issue, and watch the board update automatically.
+
+</details>
+
+---
+
 <details>
 <summary><b><code>// ARSENAL — Full Technical Stack (Click to expand)</code></b></summary>
 
